@@ -1,0 +1,20 @@
+(Ticket #481)
+fixed the cod by correcting #syn , #PEP8 #cocatination
+----------------------------------------------------------
+Ticket #481B
+fixed code by #cocatination #spaceing
+-----------------------------------------------------------
+Ticket #481C
+fixed the code by #naming #whitspace(strip) #concatination
+-----------------------------------------------------------
+(Ticket #482)
+fixed code by PEP8 #whitwspace(strip), #normalization ,#comparison operator #indentation
+------------------------------------------------------------
+(Ticket #482B)
+fixed code pep8 #normalization #indentation
+-------------------------------------------------------------
+Ticket #483
+fixed code pep8 #one import per line # grouping 
+-----------------------------------------------------------
+Ticket #484
+pep8 naming consistency & clarity
